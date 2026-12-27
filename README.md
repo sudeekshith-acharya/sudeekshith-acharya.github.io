@@ -1,4 +1,4 @@
-# acharyasudeekshith18-boop.github.io
+# sudeekshith-acharya.github.io
 
 My portfolio — a single static page with a film-style intro.
 
